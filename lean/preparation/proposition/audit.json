@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Order four gives a lower bound of two. The expression with four added before natural division implements the ceiling.",
+      "clause": "source-claim",
+      "conclusion": "The witness avoids the prescribed edge and has at least the ceiling of the order plus two divided by three.",
+      "definitions": "The matching is a finite subset of actual graph edges with no shared endpoints, and removability tests connectivity after edge deletion.",
+      "dependencies": "Uses Mathlib SimpleGraph and finite sets to encode the matching and the induced graph remaining after deletion.",
+      "hypotheses": "Each vertex has three distinct neighbors. Deleting fewer than k vertices leaves a connected graph and k is less than the order.",
+      "nonvacuity": "The complete graph on four vertices meets both connectivity premises and supplies a perfect matching avoiding a chosen edge.",
+      "quantifiers": "For every finite order and either allowed connectivity, the quantifier covers every edge of the given simple cubic graph.",
+      "scope_and_credit": "The source is Theorem 1.1 of Chu and Fujita, covering both connectivity levels in one statement.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fae0182476ba2db06dc6229e79ef543435f54c991dcd9d9fc8d778bd17037dd0",
+  "repository": "lean4human/L4H-20261214-061859-2BCF-CubicRemovableMatchingAvoidingAnEdge",
+  "reviewer_operation": "site-review-u5DMQM-3f5ZecYKMAzbaLONBBzwrRAKhJg7vGN-yXGc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For every finite order and either allowed connectivity, the quantifier covers every edge of the given simple cubic graph. The matching is a finite subset of actual graph edges with no shared endpoints, and removability tests connectivity after edge deletion. Each vertex has three distinct neighbors. Deleting fewer than k vertices leaves a connected graph and k is less than the order. The witness avoids the prescribed edge and has at least the ceiling of the order plus two divided by three. Order four gives a lower bound of two. The expression with four added before natural division implements the ceiling. The complete graph on four vertices meets both connectivity premises and supplies a perfect matching avoiding a chosen edge.",
+  "source_digest": "55ce5a28249903953644c4c4f34d2936771209657df2b04a353cb67936f89dc5",
+  "target_id": "proposition"
+}
