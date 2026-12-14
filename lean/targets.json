@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "430c07c6ab639d545d3e20788f74625111b3e4c3966c6a365a9e1262204e18fb",
-      "source": {
-        "revision": "d4d23dc8f99b121b97071090615f33b33bc82b10",
-        "path": "README.md",
-        "sha256": "55ce5a28249903953644c4c4f34d2936771209657df2b04a353cb67936f89dc5",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 2, Theorem 1.1",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "In a finite simple cubic graph of order $n$ that is $k$-vertex-connected for $k=1$ or $k=2$, each edge can be avoided by a matching of size at least $\\lceil(n+2)/3\\rceil$ whose deletion preserves $k$-vertex-connectivity.",
@@ -36,7 +23,44 @@
           "title": "三正则图中避开指定边的可移除匹配",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "In a finite simple cubic graph of order $n$ that is $k$-vertex-connected for $k=1$ or $k=2$, each edge can be avoided by a matching of size at least $\\lceil(n+2)/3\\rceil$ whose deletion preserves $k$-vertex-connectivity.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in theorem 1.1.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules.",
+          "reviewer": "site-review-u5DMQM-3f5ZecYKMAzbaLONBBzwrRAKhJg7vGN-yXGc",
+          "scope": "Page 2, Theorem 1.1",
+          "source_statement": "removable matching"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "fe66716f1423181ab9c75df8a2a6eec410cfd6f72dc6cb99a710460b218c456c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fae0182476ba2db06dc6229e79ef543435f54c991dcd9d9fc8d778bd17037dd0"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-d4d23dc8f99b121b97071090615f33b33bc82b10",
+        "reviewer": "site-review-u5DMQM-3f5ZecYKMAzbaLONBBzwrRAKhJg7vGN-yXGc",
+        "source_sha256": "55ce5a28249903953644c4c4f34d2936771209657df2b04a353cb67936f89dc5",
+        "target_digest": "430c07c6ab639d545d3e20788f74625111b3e4c3966c6a365a9e1262204e18fb"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 2, Theorem 1.1",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026.",
+        "revision": "d4d23dc8f99b121b97071090615f33b33bc82b10",
+        "sha256": "55ce5a28249903953644c4c4f34d2936771209657df2b04a353cb67936f89dc5"
+      },
+      "state": "ready",
+      "target_digest": "430c07c6ab639d545d3e20788f74625111b3e4c3966c6a365a9e1262204e18fb"
     }
   }
 }
